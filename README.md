@@ -10,10 +10,20 @@ Use ThingWeave from Cline to look up hardware guidance, organize requirements an
 
 To configure the same server in JSON, use **MCP Servers → Configure → Configure MCP Servers** and follow the [installation guide](llms-install.md). MCP clients with a different configuration format can use the same URL, Streamable HTTP transport, and built-in OAuth flow.
 
+## OAuth 2.1 scopes & tools
+
+| Scope | Capabilities & tools |
+| --- | --- |
+| `read` | Read requirements, research, build plans, approved attachments, and compute task status (`compute_tasks_list`, `compute_task_get`) for connected projects. |
+| `project:write` | Submit requirements, research findings, context checkpoints, and draft build plans. |
+| `attachment:write` | Prepare and upload attachments; each new file still requires item-by-item approval in the web workspace. |
+| `export` | Export project asset packs (`asset_export`). Exports are not engineering sign-off and are never sent to suppliers. |
+| `compute:write` | Submit compute, simulation, or calibration tasks, update run status, and return structured experiment results (`compute_task_submit`, `compute_task_update`, `experiment_result_submit`). |
+
 ## Try a read-only request
 
-Ask Cline to list the ThingWeave projects your client can access. An empty list is normal for a new account. Choose a project and authorize the client for that project before asking Cline to read or update its requirements, research, or plans. The permissions you approve control what the client can do. ThingWeave does not place orders, take payments, or manufacture hardware.
+Ask Cline to list the ThingWeave projects your client can access. An empty list is normal for a new account. Choose a project and authorize the client in your [ThingWeave workspace](https://thingweave.com/account) before asking Cline to read or update its requirements, research, or plans. The permissions you approve control what the client can do. ThingWeave does not place orders, take payments, or manufacture hardware.
 
 The separate public endpoint at `https://thingweave.com/mcp/public` offers four read-only tools without sign-in. These are `search_guides`, `get_guide`, `certification_path`, and `hardware_stage_checklist`.
 
-[ThingWeave docs](https://thingweave.com/docs) · [Privacy policy](https://thingweave.com/privacy) · [Manage client access](https://thingweave.com/oauth/grants)
+[ThingWeave workspace](https://thingweave.com/account) · [Agent setup](https://thingweave.com/agent-setup) · [ThingWeave docs](https://thingweave.com/docs) · [Privacy policy](https://thingweave.com/privacy) · [Manage client access](https://thingweave.com/oauth/grants)
