@@ -1,6 +1,11 @@
 # Install ThingWeave in Cline
 
-In the Cline panel, open **MCP Servers → Configure → Configure MCP Servers**. Add the `thingweave` entry to the existing `mcpServers` object in `cline_mcp_settings.json`. Keep the user's other server entries.
+## Quick remote-server copy block
+
+- **Server name**: `thingweave`
+- **Transport**: `streamableHttp` (Streamable HTTP)
+- **URL (full workspace, Google OAuth 2.1)**: `https://thingweave.com/mcp`
+- **URL (public guides only, no sign-in)**: `https://thingweave.com/mcp/public`
 
 ```json
 {
@@ -12,6 +17,10 @@ In the Cline panel, open **MCP Servers → Configure → Configure MCP Servers**
   }
 }
 ```
+
+## Manual JSON configuration (fallback)
+
+In the Cline panel, open **MCP Servers → Configure → Configure MCP Servers**. Add the `thingweave` entry above to the existing `mcpServers` object in `cline_mcp_settings.json`. Keep the user's other server entries.
 
 Save the file. If the server needs authentication, select **Authenticate** in Cline and have the user complete the Google sign-in and OAuth 2.1 consent in their browser. Cline manages its OAuth tokens. If prompted to verify the connection, check that Cline shows the server's tools and ask the user before any project write. A read-only test is to list the projects available to the client.
 

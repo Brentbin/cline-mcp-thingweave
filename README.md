@@ -2,7 +2,24 @@
 
 Use ThingWeave from Cline to look up hardware guidance, organize requirements and research, and draft build plans for your own hardware projects.
 
-## Connect Cline
+## Quick copy (Streamable HTTP)
+
+Paste into `cline_mcp_settings.json` (**MCP Servers → Configure → Configure MCP Servers**):
+
+```json
+{
+  "mcpServers": {
+    "thingweave": {
+      "type": "streamableHttp",
+      "url": "https://thingweave.com/mcp"
+    }
+  }
+}
+```
+
+For read-only public hardware guides without signing in, replace the URL with `https://thingweave.com/mcp/public`.
+
+## Connect Cline (manual UI fallback)
 
 1. In the Cline panel, open **MCP Servers → Remote Servers**.
 2. Enter `thingweave` as the server name and `https://thingweave.com/mcp` as the URL. Select **Streamable HTTP** and click **Add Server**.
