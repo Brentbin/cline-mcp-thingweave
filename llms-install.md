@@ -1,6 +1,6 @@
 # Install ThingWeave in Cline
 
-This guide accompanies integration version `0.3.0`.
+This guide accompanies integration version `0.4.0`.
 
 ## Quick remote-server copy block
 
