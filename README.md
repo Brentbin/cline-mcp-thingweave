@@ -1,6 +1,6 @@
 # ThingWeave for Cline
 
-Use this ThingWeave integration (version `0.5.0`) from Cline to look up hardware guidance, organize requirements and source-backed research, draft build plans, and track Topology 1 external compute experiments for your own hardware projects.
+Use this ThingWeave integration (version `0.6.0`) from Cline to check electrical compatibility and compare BOM sourcing by destination, budget and lead time. Keep plans, sources and decisions in an authorized project.
 
 ## Quick copy (Streamable HTTP)
 
@@ -17,7 +17,7 @@ Add the `thingweave` entry to `mcpServers` in `cline_mcp_settings.json`.
 }
 ```
 
-Use `https://thingweave.com/mcp/public` for eight public read-only tools without signing in.
+Use `https://thingweave.com/mcp/public` for eight public read-only tools, including board and sensor sourcing estimates without signing in.
 
 ## Connect Cline
 
