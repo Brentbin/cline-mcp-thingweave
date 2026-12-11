@@ -1,6 +1,13 @@
 # Install ThingWeave in Cline
 
-This guide accompanies integration version `0.4.0`. In the Cline panel, open **MCP Servers → Configure → Configure MCP Servers**. Add the `thingweave` entry to the existing `mcpServers` object in `cline_mcp_settings.json`. Keep the user's other server entries.
+This guide accompanies integration version `0.5.0`. In the Cline panel, open **MCP Servers → Configure → Configure MCP Servers**. Add the `thingweave` entry to the existing `mcpServers` object in `cline_mcp_settings.json`. Keep the user's other server entries.
+
+## Quick remote-server copy block
+
+- Server name `thingweave`
+- Transport `streamableHttp`
+- Workspace URL `https://thingweave.com/mcp`
+- Public read-only URL `https://thingweave.com/mcp/public`
 
 ```json
 {
