@@ -1,6 +1,6 @@
 # ThingWeave for Cline
 
-Use this ThingWeave integration (version `0.3.0`) from Cline to look up hardware guidance, organize requirements and source-backed research, draft build plans, and track Topology 1 external compute experiments for your own hardware projects.
+Use this ThingWeave integration (version `0.4.0`) from Cline to look up hardware guidance, organize requirements and source-backed research, draft build plans, and track Topology 1 external compute experiments for your own hardware projects.
 
 ## Connect Cline
 
@@ -21,8 +21,8 @@ To configure the same server in JSON, use **MCP Servers → Configure → Config
 
 ## Tools & explicit boundaries
 
-- **Project & Topology 1 compute tools (`https://thingweave.com/mcp`)**: includes `projects_list`, `project_create`, `project_bind`, requirements/research/build-plan tools, and all five Topology 1 compute tools (`compute_tasks_list`, `compute_task_get`, `compute_task_submit`, `compute_task_update`, `experiment_result_submit`) plus the four public guide tools.
-- **Public read-only endpoint (`https://thingweave.com/mcp/public`)**: serves `search_guides`, `get_guide`, `certification_path`, and `hardware_stage_checklist` without sign-in.
+- **Project & Topology 1 compute tools (`https://thingweave.com/mcp`)**: includes `projects_list`, `project_create`, `project_bind`, requirements/research/build-plan tools, and all five Topology 1 compute tools (`compute_tasks_list`, `compute_task_get`, `compute_task_submit`, `compute_task_update`, `experiment_result_submit`) plus the six public guide and reference board tools.
+- **Public read-only endpoint (`https://thingweave.com/mcp/public`)**: serves `search_guides`, `get_guide`, `certification_path`, `hardware_stage_checklist`, `search_dev_boards`, `get_dev_board_spec` without sign-in.
 - **Try a read-only request**: ask Cline to list the ThingWeave projects your client can access. An empty list is normal for a new account. Choose a project and authorize the client for that project before asking Cline to read or update its requirements, research, or plans. The permissions you approve control what the client can do.
 - **Explicit exclusions**: Formal quoting, parts procurement, manufacturing, payment, and engineering sign-off are explicitly out of scope (`payment.can_charge` is `false`). ThingWeave never collects, stores, or proxies Google Colab OAuth tokens.
 
