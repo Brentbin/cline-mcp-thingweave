@@ -1,6 +1,6 @@
 # ThingWeave for Cline
 
-Use this ThingWeave integration (version `0.6.0`) from Cline to check electrical compatibility and compare BOM sourcing by destination, budget and lead time. Keep plans, sources and decisions in an authorized project.
+Use this ThingWeave integration (version `0.7.0`) from Cline to check electrical compatibility and compare BOM sourcing by destination, budget and lead time. Keep plans, sources and decisions in an authorized project.
 
 ## Quick copy (Streamable HTTP)
 
@@ -17,7 +17,7 @@ Add the `thingweave` entry to `mcpServers` in `cline_mcp_settings.json`.
 }
 ```
 
-Use `https://thingweave.com/mcp/public` for eight public read-only tools, including board and sensor sourcing estimates without signing in.
+Use `https://thingweave.com/mcp/public` for nine public read-only tools, including board and sensor sourcing estimates without signing in.
 
 ## Connect Cline
 
@@ -38,8 +38,8 @@ To configure the same server in JSON, use **MCP Servers → Configure → Config
 
 ## Tools & explicit boundaries
 
-- **Project & Topology 1 compute tools (`https://thingweave.com/mcp`)**: includes `projects_list`, `project_create`, `project_bind`, requirements/research/build-plan tools, and all five Topology 1 compute tools (`compute_tasks_list`, `compute_task_get`, `compute_task_submit`, `compute_task_update`, `experiment_result_submit`) plus eight public read-only tools for guides, XIAO boards, DFRobot sensors, and IoT telemetry stacks.
-- **Public read-only endpoint (`https://thingweave.com/mcp/public`)**: serves `search_guides`, `get_guide`, `certification_path`, `hardware_stage_checklist`, `search_dev_boards`, `get_dev_board_spec`, `search_compatible_sensors`, `recommend_iot_cloud_stack` without sign-in.
+- **Project & Topology 1 compute tools (`https://thingweave.com/mcp`)**: includes `projects_list`, `project_create`, `project_bind`, requirements/research/build-plan tools, and all five Topology 1 compute tools (`compute_tasks_list`, `compute_task_get`, `compute_task_submit`, `compute_task_update`, `experiment_result_submit`) plus nine public read-only tools for guides, XIAO boards, DFRobot sensors, and IoT telemetry stacks.
+- **Public read-only endpoint (`https://thingweave.com/mcp/public`)**: serves `search_guides`, `get_guide`, `certification_path`, `hardware_stage_checklist`, `search_dev_boards`, `get_dev_board_spec`, `search_compatible_sensors`, `recommend_iot_cloud_stack`, `localize_hardware_bom` without sign-in.
 - **Try a read-only request**: ask Cline to list the ThingWeave projects your client can access. An empty list is normal for a new account. Choose a project and authorize the client for that project before asking Cline to read or update its requirements, research, or plans. The permissions you approve control what the client can do.
 - **Explicit exclusions**: Formal quoting, parts procurement, manufacturing, payment, and engineering sign-off are explicitly out of scope (`payment.can_charge` is `false`). ThingWeave never collects, stores, or proxies Google Colab OAuth tokens.
 
