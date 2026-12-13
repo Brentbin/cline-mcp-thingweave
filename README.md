@@ -1,6 +1,6 @@
 # ThingWeave for Cline
 
-Use this ThingWeave integration (version `0.8.0`) from Cline to check electrical compatibility and compare BOM sourcing by destination, budget and lead time. Keep plans, sources and decisions in an authorized project.
+Use this ThingWeave integration (version `0.8.3`) from Cline to check electrical compatibility and compare BOM sourcing by destination, budget and lead time. Keep plans, sources and decisions in an authorized project.
 
 ## Quick copy (Streamable HTTP)
 
